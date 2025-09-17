@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../Downloads/imageye"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "MYNTRA"
+	}
+}
